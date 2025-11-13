@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Totoro Cult",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["script.js"]
+    }
+  ],
+  "action": {
+    "default_icon": "totoro-thumbnail.png",
+    "default_title": "Totoro Cult"
+  }
+}
